@@ -1,0 +1,16 @@
+from tkinter import *
+window = Tk()
+window.title("Login Page")
+window.geometry("500x500")
+frame = Frame(master = window , borderwidth = 1)
+frame.place(x=20,y=0)
+label = Label(master = frame,text = "full name")
+label.place(x=40,y=20)
+entry = Entry()
+entry.place(x=115,y=20)
+label2 = Label(master=frame,text = "email")
+label2.place(x=40,y=80)
+entry2 = Entry()
+entry2.place(x=115,y=80)
+
+window.mainloop()
